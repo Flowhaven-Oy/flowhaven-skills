@@ -1,5 +1,9 @@
 # Changelog
 
+## Repository (December 2026)
+
+- Added the Apache License 2.0 (`LICENSE`). The skill itself is unchanged.
+
 ## flowhaven-insights 1.0.0 (November 2026)
 
 Initial release.

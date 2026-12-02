@@ -78,3 +78,7 @@ plugins/flowhaven-suite/                     the plugin
 docs/                                        setup, guardrails and pilot guides
 dist/                                        the skill as a zip, with its checksum
 ```
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
