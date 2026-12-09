@@ -4,13 +4,19 @@
     "name": "Flowhaven"
   },
   "metadata": {
-    "description": "Claude skills for teams using the Flowhaven licensing suite."
+    "description": "Claude skills from Flowhaven: brand licensing know-how for anyone, and read-only questions for teams using the Flowhaven licensing suite."
   },
   "plugins": [
     {
       "name": "flowhaven-suite",
       "source": "./plugins/flowhaven-suite",
       "description": "Read-only. Ask questions about your Flowhaven org's agreements, minimum guarantees, granted rights, submissions and royalty reports through a connected Salesforce connector.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "flowhaven-licensing",
+      "source": "./plugins/flowhaven-licensing",
+      "description": "Brand licensing know-how for licensors, licensees and agents: deal economics, royalties and brand assurance. No Flowhaven account needed.",
       "version": "1.0.0"
     }
   ]

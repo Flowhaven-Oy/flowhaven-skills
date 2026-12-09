@@ -1,6 +1,11 @@
 # Flowhaven skills for Claude
 
-Claude skills for teams using the Flowhaven licensing suite, a licensing and merchandising platform built on Salesforce.
+Claude skills from Flowhaven, the licensing and merchandising platform built on Salesforce.
+
+| Plugin | Skills | For |
+| --- | --- | --- |
+| `flowhaven-suite` | [flowhaven-insights](#flowhaven-insights) | Teams using Flowhaven: read-only questions about your own org |
+| `flowhaven-licensing` | [Brand Licensing Skills](#brand-licensing-skills) | Anyone in licensing: licensors, licensees and agents. No Flowhaven account needed |
 
 ## flowhaven-insights
 
@@ -61,6 +66,23 @@ More, grouped by role, in [question-patterns.md](plugins/flowhaven-suite/skills/
 
 If you ask for a change, Claude offers to draft what the record would contain so you can enter it yourself.
 
+## Brand Licensing Skills
+
+Skills that teach how brand licensing works and help people do the work, for licensors, licensees and licensing agents. They need no Flowhaven account and never connect to your data.
+
+- `flowhaven-licensing-fundamentals`: the business model, deal economics, rights and the licensing workflow; model a deal. Start here.
+- `flowhaven-licensing-royalties`: validate royalty reports, calculate recoupment and shortfall, close quarters, plan audits.
+- `flowhaven-licensing-brand-assurance`: style guides, approval stages, submission reviews and clear feedback.
+
+Install in Claude Code with:
+
+```
+/plugin marketplace add Flowhaven-Oy/flowhaven-skills
+/plugin install flowhaven-licensing@flowhaven
+```
+
+In the Claude app, add the same marketplace under **Customize, Plugins** and install **flowhaven-licensing**. Details, example questions and zip downloads are in the [plugin README](plugins/flowhaven-licensing/README.md).
+
 ## Safety
 
 The skill is read-only by design, but the real control is the Salesforce user you connect with. Read [admin guardrails](docs/admin-guardrails.md) before connecting, and see [SECURITY.md](SECURITY.md) for how to report a problem. Running a pilot? See the [pilot playbook](docs/pilot-playbook.md).
@@ -73,10 +95,12 @@ Flowhaven is a licensing and merchandising platform built on Salesforce. Learn m
 
 ```
 .claude-plugin/marketplace.json              the marketplace listing
-plugins/flowhaven-suite/                     the plugin
+plugins/flowhaven-suite/                     the Flowhaven org plugin
   skills/flowhaven-insights/                 the skill source
-docs/                                        setup, guardrails and pilot guides
-dist/                                        the skill as a zip, with its checksum
+plugins/flowhaven-licensing/                 the Brand Licensing Skills plugin
+  skills/flowhaven-licensing-*/              the skill sources
+docs/                                        setup, guardrails and pilot guides for flowhaven-insights
+dist/                                        each skill as a zip, with checksums
 ```
 
 ## License
