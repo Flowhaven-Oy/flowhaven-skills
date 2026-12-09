@@ -1,7 +1,7 @@
 {
   "name": "flowhaven-licensing",
-  "description": "Brand licensing know-how for licensors, licensees and licensing agents: deal economics, royalties and brand assurance. Works without a Flowhaven account and never connects to your data.",
-  "version": "1.0.0",
+  "description": "Brand licensing know-how for licensors, licensees and licensing agents: strategy, deal economics, partners, contracts, brand assurance, royalties, operations and leadership. Works without a Flowhaven account and never connects to your data.",
+  "version": "1.1.0",
   "license": "Apache-2.0",
   "author": {
     "name": "Flowhaven"

@@ -1,5 +1,17 @@
 # Changelog
 
+## flowhaven-licensing 1.1.0 (December 2026)
+
+Adds five skills, so the plugin now covers all 8 areas of licensing work.
+
+- `flowhaven-licensing-strategy`: licensability, category and territory priorities, licensee portfolio and exclusivity, business case, market sizing method.
+- `flowhaven-licensing-commercial`: target lists, licensee due diligence, pitches, term sheets and deal memos, onboarding, partner reviews, underperforming licensees, renewals.
+- `flowhaven-licensing-contracts`: IP planning, agreement abstracts, deal memo checks, rights maps and double licensing checks, obligations calendars, amendments and termination.
+- `flowhaven-licensing-operations`: process mapping, RACI, data standards and taxonomy, choosing licensing software, reporting, AI in licensing, onboarding at scale.
+- `flowhaven-licensing-leadership`: KPIs with formulas, P&L and budget, board updates, team design and job descriptions, portfolio reviews, agency economics.
+- The skills give no market sizes, rates or benchmarks from general knowledge, list no real companies or people as prospects, and keep country law as questions for counsel.
+- fundamentals, royalties and brand-assurance are unchanged. Existing installs update from `/plugin`, Marketplaces, flowhaven.
+
 ## flowhaven-licensing 1.0.0 (December 2026)
 
 Initial release of the Brand Licensing Skills, a second plugin in this marketplace.

@@ -71,8 +71,13 @@ If you ask for a change, Claude offers to draft what the record would contain so
 Skills that teach how brand licensing works and help people do the work, for licensors, licensees and licensing agents. They need no Flowhaven account and never connect to your data.
 
 - `flowhaven-licensing-fundamentals`: the business model, deal economics, rights and the licensing workflow; model a deal. Start here.
-- `flowhaven-licensing-royalties`: validate royalty reports, calculate recoupment and shortfall, close quarters, plan audits.
+- `flowhaven-licensing-strategy`: licensability, categories and territories, licensee portfolio, business case.
+- `flowhaven-licensing-commercial`: target lists, licensee due diligence, term sheets, onboarding, partner reviews, renewals.
+- `flowhaven-licensing-contracts`: agreement abstracts, deal memo checks, rights maps, obligations and renewal calendars.
 - `flowhaven-licensing-brand-assurance`: style guides, approval stages, submission reviews and clear feedback.
+- `flowhaven-licensing-royalties`: validate royalty reports, calculate recoupment and shortfall, close quarters, plan audits.
+- `flowhaven-licensing-operations`: process mapping, data standards, choosing systems, reporting, using AI safely.
+- `flowhaven-licensing-leadership`: KPIs, P&L and budget, board updates, team design, portfolio reviews.
 
 Install in Claude Code with:
 
@@ -81,7 +86,7 @@ Install in Claude Code with:
 /plugin install flowhaven-licensing@flowhaven
 ```
 
-In the Claude app, add the same marketplace under **Customize, Plugins** and install **flowhaven-licensing**. Details, example questions and zip downloads are in the [plugin README](plugins/flowhaven-licensing/README.md).
+In the Claude app, add the same marketplace under **Customize, Plugins** and install **flowhaven-licensing**. Already installed? Update from `/plugin`, Marketplaces, flowhaven. Details, example questions, update steps and zip downloads are in the [plugin README](plugins/flowhaven-licensing/README.md).
 
 ## Safety
 

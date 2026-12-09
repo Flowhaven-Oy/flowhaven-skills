@@ -16,8 +16,8 @@
     {
       "name": "flowhaven-licensing",
       "source": "./plugins/flowhaven-licensing",
-      "description": "Brand licensing know-how for licensors, licensees and agents: deal economics, royalties and brand assurance. No Flowhaven account needed.",
-      "version": "1.0.0"
+      "description": "Brand licensing know-how for licensors, licensees and agents: strategy, deals, partners, contracts, brand assurance, royalties, operations and leadership. No Flowhaven account needed.",
+      "version": "1.1.0"
     }
   ]
 }
