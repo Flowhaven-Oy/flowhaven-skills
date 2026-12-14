@@ -1,5 +1,9 @@
 # Changelog
 
+## Repository (December 2026): connection guide tested
+
+- The connection guide was walked through in a production Flowhaven org, up to registering Claude as an agent. It now uses the read-only **SObject Reads** MCP server instead of SObject All, copies the server URL from Salesforce, makes the permission set required, and shows the read-only scope settings step by step. The Agent ID and client secret go into Claude's connector.
+
 ## Repository (December 2026): connection guide
 
 - [Connect Claude to your Flowhaven org](docs/connect-claude-to-flowhaven.md) now follows Salesforce's new flow: register Claude as an agent in the Headless Toolkit app instead of creating an External Client App by hand, which Salesforce no longer allows for MCP. Covers preparing the org, usage-based billing in production, Agent Actions, the new MCP server names and moving an existing External Client App before 8 December 2027.

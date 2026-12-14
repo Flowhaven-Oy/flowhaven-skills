@@ -6,9 +6,8 @@ A good pilot is small, read-only, two to four weeks long, and has three named qu
 
 - Start in a full or partial copy sandbox. Move to production only after the team trusts the answers.
 - Connect with a dedicated read-only Salesforce user or permission set: read access to the Flowhaven objects in scope that matches each person's own user license level, no Create, Edit or Delete, API Enabled. This is the real lock; the skill is the second one. See [admin guardrails](admin-guardrails.md).
-- Register Claude in Salesforce's Headless Toolkit app with the read-only permission set and a read-only scope, and activate only the **SObject All** MCP server. See [Connect Claude to your Flowhaven org](connect-claude-to-flowhaven.md).
-- In production, check usage-based billing (Flex Credits) first: Salesforce requires it to register an agent, and counts Claude's requests as Agent Actions. Sandboxes aren't metered.
-- Where Claude lets you set tool permissions on the connector, block the create, update and delete tools.
+- Register Claude in Salesforce's Headless Toolkit app with the read-only permission set and a read-only scope, and activate only the **SObject Reads** MCP server. See [Connect Claude to your Flowhaven org](connect-claude-to-flowhaven.md).
+- In production, Salesforce counts Claude's requests as Agent Actions and may ask for usage-based billing (Flex Credits) before you can register an agent. Sandboxes aren't metered.
 - Use Claude Team or Enterprise so admins control the connector, retention and who has access.
 - Check your own AI and data policy, and any agreement clauses with your licensees, before connecting production data.
 

@@ -32,13 +32,12 @@ Claude cannot read a field the user cannot read.
 
 ## 4. Per-user sign in
 
-Every person signs in to Salesforce through the connector with their own user. Sign in goes through Salesforce's own login page, so no Salesforce password is stored in Claude. Claude connects as an agent registered in Salesforce's Headless Toolkit app. Treat the registered agent's consumer key, and any client secret, like a password: only an admin should handle them, and only in Claude's connector settings.
+Every person signs in to Salesforce through the connector with their own user. Sign in goes through Salesforce's own login page, so no Salesforce password is stored in Claude. Claude connects as an agent registered in Salesforce's Headless Toolkit app. Treat the registered agent's client secret like a password: only an admin should handle them, and only in Claude's connector settings.
 
 ## 5. Lock down the connector in Claude
 
-- Where Claude lets you set tool permissions on the connector, block the create, update and delete tools.
-- Activate only the **SObject All** MCP server (`platform/sobject-all`) in Salesforce. Leave the other servers off for this version.
-- When you register Claude in the Headless Toolkit app, pick the read-only permission set so only those people can use it, and assign a scope that allows only the Flowhaven objects your team needs.
+- Activate only the **SObject Reads** MCP server (`platform/sobject-reads`) in Salesforce. It has no tools that create, change or delete records. Leave the other servers off.
+- When you register Claude in the Headless Toolkit app, always pick a permission set: without one, any user can authorise the agent. Assign a scope with Read allowed and Create, Edit and Delete blocked, and remove the Account and Contact exceptions Salesforce adds by default.
 - On Team and Enterprise plans, only Owners add connectors. Decide who in your Claude organization may use the Flowhaven connector.
 
 ## 6. Know how to switch it off

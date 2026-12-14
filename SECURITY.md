@@ -11,14 +11,14 @@ A skill is guidance for Claude, not an access control. What Claude can actually 
 - Connect each person as themselves with a read-only permission set.
 - Never connect as an administrator or with Modify All Data.
 - Use field-level security to hide bank, tax and personal data.
-- Block the create, update and delete tools in Claude's connector settings where available.
+- Use the read-only **SObject Reads** MCP server and a read-only agent scope in Salesforce.
 - Start in a sandbox.
 
 Full guidance: [docs/admin-guardrails.md](docs/admin-guardrails.md).
 
 ## Secrets
 
-Claude never needs your password, tokens, keys or the consumer key and client secret of the agent registered in Salesforce in a chat. Sign in happens through Salesforce's own login page. If a secret is ever pasted into a chat, rotate it.
+Claude never needs your password, tokens, keys or the client secret of the agent registered in Salesforce in a chat. Sign in happens through Salesforce's own login page. If a secret is ever pasted into a chat, rotate it.
 
 ## Reporting a problem
 
