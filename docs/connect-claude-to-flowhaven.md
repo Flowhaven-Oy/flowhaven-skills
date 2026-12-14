@@ -54,7 +54,7 @@ Salesforce lets only people with the permission set you pick at registration use
 6. Name the scope `Flowhaven read-only`, click **Next**, keep **Block most data access by default** and click **Next**.
 7. On the exceptions page:
    - in the **Base access** row, click **Read** so it says **Allowed**. Create, Edit and Delete stay **Blocked**;
-   - under **Exceptions**, click **Remove** on **Account** and **Contact**. Salesforce adds them with create and edit allowed.
+   - under **Exceptions**, click **Remove** on **Account** and **Contact**. Salesforce adds them with create and edit allowed. Once removed, they follow the base row, so Claude can still read licensees and contacts but can't change them.
 8. Click **Next**, check the summary says Read allowed and everything else blocked, and click **Create & Apply**.
 
 The agent page now shows **Scoped Access: Flowhaven read-only**. Two values from it go into Claude:

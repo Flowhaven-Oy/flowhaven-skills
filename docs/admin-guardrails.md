@@ -37,7 +37,7 @@ Every person signs in to Salesforce through the connector with their own user. S
 ## 5. Lock down the connector in Claude
 
 - Activate only the **SObject Reads** MCP server (`platform/sobject-reads`) in Salesforce. It has no tools that create, change or delete records. Leave the other servers off.
-- When you register Claude in the Headless Toolkit app, always pick a permission set: without one, any user can authorise the agent. Assign a scope with Read allowed and Create, Edit and Delete blocked, and remove the Account and Contact exceptions Salesforce adds by default.
+- When you register Claude in the Headless Toolkit app, always pick a permission set: without one, any user can authorise the agent. Assign a scope with Read allowed and Create, Edit and Delete blocked, and remove the Account and Contact exceptions Salesforce adds by default. Removing them keeps read access to licensees and contacts through the base row and takes away create and edit.
 - On Team and Enterprise plans, only Owners add connectors. Decide who in your Claude organization may use the Flowhaven connector.
 
 ## 6. Know how to switch it off
