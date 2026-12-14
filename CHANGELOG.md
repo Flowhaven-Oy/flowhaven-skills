@@ -1,5 +1,10 @@
 # Changelog
 
+## Repository (December 2026): connection guide
+
+- [Connect Claude to your Flowhaven org](docs/connect-claude-to-flowhaven.md) now follows Salesforce's new flow: register Claude as an agent in the Headless Toolkit app instead of creating an External Client App by hand, which Salesforce no longer allows for MCP. Covers preparing the org, usage-based billing in production, Agent Actions, the new MCP server names and moving an existing External Client App before 8 December 2027.
+- Admin guardrails, pilot playbook and SECURITY.md updated to match. The skills are unchanged.
+
 ## flowhaven-licensing 1.1.0 (December 2026)
 
 Adds five skills, so the plugin now covers all 8 areas of licensing work.

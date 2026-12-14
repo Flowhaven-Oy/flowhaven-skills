@@ -32,17 +32,18 @@ Claude cannot read a field the user cannot read.
 
 ## 4. Per-user sign in
 
-Every person signs in to Salesforce through the connector with their own user. Sign in uses OAuth with PKCE, so no password or secret is stored in Claude. Treat the External Client App's Consumer Key like a password: only an admin should handle it, and only in Claude's connector settings.
+Every person signs in to Salesforce through the connector with their own user. Sign in goes through Salesforce's own login page, so no Salesforce password is stored in Claude. Claude connects as an agent registered in Salesforce's Headless Toolkit app. Treat the registered agent's consumer key, and any client secret, like a password: only an admin should handle them, and only in Claude's connector settings.
 
 ## 5. Lock down the connector in Claude
 
 - Where Claude lets you set tool permissions on the connector, block the create, update and delete tools.
-- Activate only the `sobject-all` MCP server in Salesforce. Leave `headless-360` off for this version.
+- Activate only the **SObject All** MCP server (`platform/sobject-all`) in Salesforce. Leave the other servers off for this version.
+- When you register Claude in the Headless Toolkit app, pick the read-only permission set so only those people can use it, and assign a scope that allows only the Flowhaven objects your team needs.
 - On Team and Enterprise plans, only Owners add connectors. Decide who in your Claude organization may use the Flowhaven connector.
 
 ## 6. Know how to switch it off
 
-- **Revoke the External Client App:** in Setup, revoke OAuth access for a user, or disable or delete the External Client App to cut off everyone at once.
+- **Remove the agent:** in the Headless Toolkit app, open **Agent Identity** and remove Claude's registration to cut off everyone at once. If you still use an older hand-made External Client App, disable or delete it in Setup.
 - **Remove the connector:** a Claude Owner removes it under **Organization settings, Connectors**. Individuals can disconnect under **Customize, Connectors**.
 - **Remove the permission set** from anyone who should no longer have access.
 
@@ -50,6 +51,7 @@ Every person signs in to Salesforce through the connector with their own user. S
 
 - **Setup Audit Trail:** confirm that no configuration changes were made through the Claude user.
 - **Login History:** review sign ins by Claude users and the app used.
+- **Agent Tracing (Beta):** in the Headless Toolkit app, review what the registered Claude agent did. Turn it on under **Agent Observability (Beta)** in Setup.
 - Field history and record history: with a read-only user these should show no changes by that user. Any change is a sign the permission set is wrong.
 
 ## 8. Sandbox first

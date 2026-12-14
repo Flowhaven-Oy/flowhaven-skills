@@ -18,7 +18,7 @@ Full guidance: [docs/admin-guardrails.md](docs/admin-guardrails.md).
 
 ## Secrets
 
-Claude never needs your password, tokens, keys or the External Client App's Consumer Key in a chat. Sign in happens through Salesforce's own login page. If a secret is ever pasted into a chat, rotate it.
+Claude never needs your password, tokens, keys or the consumer key and client secret of the agent registered in Salesforce in a chat. Sign in happens through Salesforce's own login page. If a secret is ever pasted into a chat, rotate it.
 
 ## Reporting a problem
 
